@@ -165,7 +165,10 @@ export default function ServicesSection() {
           return (
             <div
               key={service.id}
-              ref={(el) => (cardRefs.current[index] = el)}
+              ref={(el) => {
+                cardRefs.current[index] = el;
+              }}
+
               className="absolute inset-0 rounded-lg overflow-hidden border"
               style={{
                 background: 'rgba(15,30,50,0.8)',
