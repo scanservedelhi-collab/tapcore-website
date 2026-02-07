@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import ContactFormModal from './ContactFormModal';
 
 const navLinks = [
   { label: 'Work', href: '#work' },
@@ -11,6 +12,7 @@ const navLinks = [
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,6 +43,7 @@ export default function Navigation() {
 
   return (
     <>
+      <ContactFormModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
       <nav
         className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${
           isScrolled
@@ -67,7 +70,7 @@ export default function Navigation() {
             <img 
               src="/tapcore_logo.png" 
               alt="Tapcore Media"
-              className="h-10 md:h-12 w-auto"
+              className="h-8 sm:h-10 md:h-12 w-auto"
               style={{ 
                 filter: 'drop-shadow(0 2px 10px rgba(0, 150, 255, 0.3))',
               }}
@@ -75,12 +78,12 @@ export default function Navigation() {
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-6 lg:gap-8">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
-                className="text-sm transition-colors"
+                className="text-xs lg:text-sm transition-colors"
                 style={{ color: 'rgba(255, 255, 255, 0.7)' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.color = '#00d4ff';
@@ -96,7 +99,10 @@ export default function Navigation() {
                 {link.label}
               </a>
             ))}
-            <button className="btn-primary text-sm py-2 px-5">
+            <button 
+              onClick={() => setIsModalOpen(true)}
+              className="btn-primary text-xs lg:text-sm py-2 px-4 lg:px-5"
+            >
               Start a project
             </button>
           </div>
@@ -129,12 +135,12 @@ export default function Navigation() {
           backdropFilter: 'blur(10px)',
         }}
       >
-        <div className="flex flex-col items-center justify-center h-full gap-8">
+        <div className="flex flex-col items-center justify-center h-full gap-6 sm:gap-8">
           {navLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
-              className="font-display text-3xl font-bold transition-colors"
+              className="font-display text-xl sm:text-2xl md:text-3xl font-bold transition-colors"
               style={{ color: 'rgba(255, 255, 255, 0.9)' }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.color = '#00d4ff';
@@ -150,7 +156,15 @@ export default function Navigation() {
               {link.label}
             </a>
           ))}
-          <button className="btn-primary mt-4">Start a project</button>
+          <button 
+            onClick={() => {
+              setIsModalOpen(true);
+              setIsMobileMenuOpen(false);
+            }}
+            className="btn-primary mt-4 text-sm sm:text-base"
+          >
+            Start a project
+          </button>
         </div>
       </div>
     </>

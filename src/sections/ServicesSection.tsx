@@ -8,22 +8,22 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     id: 1,
-    title: 'Strategy',
-    description: 'Positioning, messaging, and channel planning that actually fits your business.',
+    title: 'What we are',
+    description: 'A pioneering performance marketing agency, specializes in global mobile app campaigns.',
     image: '/services_strategy.jpg',
     icon: Lightbulb,
   },
   {
     id: 2,
-    title: 'Creative Production',
-    description: 'Film, photography, design, and copy—built for feeds, out-of-home, and everything between.',
+    title: 'What we do',
+    description: 'Harnessing the power of a global network, we secure 50 million+ installs each month on a worldwide scale.',
     image: '/services_production.jpg',
     icon: Camera,
   },
   {
     id: 3,
-    title: 'Media & Distribution',
-    description: 'Paid social, programmatic, and influencer deployment with ruthless efficiency.',
+    title: 'What we have',
+    description: 'With premium traffic, retargeting capabilities complemented by creative solutions, we engage users seamlessly at every stage.',
     image: '/services_media.jpg',
     icon: Share2,
   },
@@ -131,7 +131,7 @@ export default function ServicesSection() {
       }}
     >
       {/* Top left label */}
-      <div ref={labelRef} className="absolute left-[6vw] top-[10vh]">
+      <div ref={labelRef} className="absolute left-[3vw] sm:left-[6vw] top-[8vh] sm:top-[10vh]">
         <span
           className="font-mono text-xs uppercase tracking-widest"
           style={{ color: 'rgba(0,212,255,0.8)' }}
@@ -143,7 +143,7 @@ export default function ServicesSection() {
       {/* Top right description */}
       <div
         ref={topRightRef}
-        className="absolute right-[6vw] top-[10vh] w-[30vw] max-w-[360px] text-right"
+        className="hidden sm:block absolute right-[6vw] top-[10vh] w-[30vw] max-w-[360px] text-right"
       >
         <p
           className="text-sm leading-relaxed"
@@ -156,7 +156,7 @@ export default function ServicesSection() {
       {/* Cards Container */}
       <div
         ref={cardsContainerRef}
-        className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[72vw] max-w-[1000px] h-[54vh] max-h-[500px]"
+        className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] sm:w-[80vw] md:w-[72vw] max-w-[1000px] h-[70vh] sm:h-[60vh] md:h-[54vh] max-h-[500px]"
         style={{ perspective: '1200px' }}
       >
         {services.map((service, index) => {
@@ -177,15 +177,15 @@ export default function ServicesSection() {
                 willChange: 'transform, opacity',
               }}
             >
-              <div className="flex h-full">
+              <div className="flex h-full flex-col md:flex-row">
                 {/* Left */}
-                <div className="flex-1 p-8 md:p-12 flex flex-col justify-center">
-                  <div className="flex items-center gap-3 mb-6">
+                <div className="flex-1 p-4 sm:p-8 md:p-12 flex flex-col justify-center">
+                  <div className="flex items-center gap-3 mb-4 sm:mb-6">
                     <div
-                      className="w-10 h-10 rounded-full flex items-center justify-center"
+                      className="w-8 sm:w-10 h-8 sm:h-10 rounded-full flex items-center justify-center"
                       style={{ background: 'rgba(0,150,255,0.15)' }}
                     >
-                      <Icon className="w-5 h-5 text-[#00d4ff]" />
+                      <Icon className="w-4 sm:w-5 h-4 sm:h-5 text-[#00d4ff]" />
                     </div>
                     <span
                       className="font-mono text-xs uppercase tracking-widest"
@@ -196,14 +196,14 @@ export default function ServicesSection() {
                   </div>
 
                   <h3
-                    className="font-display text-2xl md:text-3xl font-bold mb-4"
+                    className="font-display text-lg sm:text-2xl md:text-3xl font-bold mb-2 sm:mb-4"
                     style={{ color: 'rgba(255,255,255,0.95)' }}
                   >
                     {service.title}
                   </h3>
 
                   <p
-                    className="text-sm md:text-base leading-relaxed max-w-[320px]"
+                    className="text-xs sm:text-sm md:text-base leading-relaxed max-w-[320px]"
                     style={{ color: 'rgba(255,255,255,0.6)' }}
                   >
                     {service.description}
@@ -211,7 +211,7 @@ export default function ServicesSection() {
                 </div>
 
                 {/* Right */}
-                <div className="w-[45%] h-full relative overflow-hidden">
+                <div className="hidden md:block w-[45%] h-full relative overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}

@@ -93,7 +93,7 @@ export default function ManifestoSection() {
           style={{ willChange: 'transform, opacity' }}
         >
           <span 
-            className="font-display text-[25vw] font-black uppercase select-none"
+            className="font-display text-[60vw] sm:text-[40vw] md:text-[25vw] font-black uppercase select-none"
             style={{
               WebkitTextStroke: '1px rgba(0, 150, 255, 0.15)',
               WebkitTextFillColor: 'transparent',
@@ -104,10 +104,10 @@ export default function ManifestoSection() {
         </div>
 
         {/* Main content */}
-        <div className="relative z-10 text-center px-[6vw] translate-y-[-6vh]">
+        <div className="relative z-10 text-center px-[3vw] sm:px-[6vw] translate-y-[-4vh] sm:translate-y-[-6vh]">
           <h2
             ref={headlineRef}
-            className="font-display text-[8vw] md:text-[6vw] font-black uppercase leading-[0.95] tracking-tight"
+            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase leading-[0.95] tracking-tight"
             style={{ color: 'rgba(255, 255, 255, 0.95)' }}
           >
             <span className="word inline-block">We</span>{' '}
@@ -130,10 +130,10 @@ export default function ManifestoSection() {
         </div>
 
         {/* Bottom left paragraph */}
-        <div className="absolute left-[6vw] bottom-[6vh] w-[34vw] max-w-[420px]">
+        <div className="absolute left-[3vw] sm:left-[6vw] bottom-[6vh] w-[60vw] sm:w-[34vw] max-w-[420px]">
           <p
             ref={paragraphRef}
-            className="text-sm md:text-base leading-relaxed"
+            className="text-xs sm:text-sm md:text-base leading-relaxed"
             style={{ color: 'rgba(255, 255, 255, 0.6)' }}
           >
             We build the systems, stories, and signals that turn brands into daily habits.
@@ -143,14 +143,14 @@ export default function ManifestoSection() {
         {/* Bottom right CTAs */}
         <div
           ref={ctaRef}
-          className="absolute right-[6vw] bottom-[6vh] flex items-center gap-4"
+          className="absolute right-[3vw] sm:right-[6vw] bottom-[6vh] flex flex-col sm:flex-row items-center gap-2 sm:gap-4"
         >
-          <button className="btn-primary flex items-center gap-2">
+          <button className="btn-primary flex items-center gap-2 text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-3">
             See our work
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
           </button>
-          <button className="btn-secondary flex items-center gap-2">
-            <Users className="w-4 h-4" />
+          <button className="btn-secondary flex items-center gap-2 text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-3">
+            <Users className="w-3 h-3 sm:w-4 sm:h-4" />
             Meet the team
           </button>
         </div>

@@ -189,7 +189,7 @@ export default function HeroSection() {
         {/* Logo */}
         <p
           ref={headingRef}
-          className="mt-0 text-5xl md:text-7xl font-extrabold tracking-wide"
+          className="mt-0 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight sm:tracking-wide px-4 sm:px-0"
           style={{ 
             color: 'rgba(255, 255, 255, 1)',
             textShadow: '0 4px 30px rgba(0, 150, 255, 0.6)',
@@ -202,7 +202,7 @@ export default function HeroSection() {
         {/* Tagline */}
         <p
           ref={taglineRef}
-          className="mt-6 text-xl md:text-2xl font-light tracking-widest uppercase"
+          className="mt-4 sm:mt-6 text-sm sm:text-lg md:text-2xl font-light tracking-widest uppercase px-4 sm:px-0"
           style={{ 
             color: 'rgba(255, 255, 255, 0.9)',
             textShadow: '0 2px 20px rgba(0, 150, 255, 0.5)',
@@ -216,10 +216,10 @@ export default function HeroSection() {
       {/* Bottom Left Copy */}
       <div
         ref={bottomLeftRef}
-        className="absolute left-[6vw] bottom-[10vh] w-[26vw] max-w-[320px] z-10"
+        className="absolute left-[3vw] sm:left-[6vw] bottom-[8vh] sm:bottom-[10vh] w-[50vw] sm:w-[26vw] max-w-[320px] z-10"
       >
         <p 
-          className="text-sm md:text-base leading-relaxed"
+          className="text-xs sm:text-sm md:text-base leading-relaxed"
           style={{ color: 'rgba(255, 255, 255, 0.8)' }}
         >
           Creative campaigns for brands that move fast.
@@ -229,7 +229,7 @@ export default function HeroSection() {
       {/* Bottom Right Micro CTA */}
       <div
         ref={bottomRightRef}
-        className="absolute right-[6vw] bottom-[10vh] z-10"
+        className="absolute right-[3vw] sm:right-[6vw] bottom-[8vh] sm:bottom-[10vh] z-10"
       >
         <span 
           className="font-mono text-xs uppercase tracking-widest"
@@ -242,7 +242,7 @@ export default function HeroSection() {
       {/* Hairline Divider */}
       <div
         ref={hairlineRef}
-        className="absolute left-[6vw] right-[6vw] bottom-[18vh] origin-center z-10"
+        className="absolute left-[3vw] sm:left-[6vw] right-[3vw] sm:right-[6vw] bottom-[16vh] sm:bottom-[18vh] origin-center z-10"
         style={{ 
           height: '1px',
           background: 'linear-gradient(90deg, transparent, rgba(0, 150, 255, 0.4), transparent)',

@@ -6,7 +6,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   { value: '120+', label: 'Campaigns shipped' },
-  { value: '40%', label: 'Average efficiency gain' },
+  { value: '87%', label: 'Average efficiency gain' },
   { value: '12', label: 'Markets active' },
 ];
 
@@ -109,20 +109,20 @@ export default function StatsSection() {
         background: 'linear-gradient(180deg, rgba(5, 16, 32, 0.98) 0%, rgba(10, 22, 40, 0.95) 100%)',
       }}
     >
-      <div className="absolute inset-0 flex">
+      <div className="absolute inset-0 flex flex-col md:flex-row">
         {/* Left Column - Stats */}
         <div
           ref={statsRef}
-          className="w-1/2 h-full flex flex-col justify-center pl-[6vw] pr-[4vw]"
+          className="w-full md:w-1/2 h-auto md:h-full flex flex-col justify-center px-[3vw] sm:px-[6vw] py-8 md:py-0 md:pl-[6vw] md:pr-[4vw]"
         >
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="stat-block mb-12 last:mb-0"
+              className="stat-block mb-8 md:mb-12 last:mb-0"
             >
-              <div className="flex items-baseline gap-4">
+              <div className="flex items-baseline gap-2 sm:gap-4">
                 <span 
-                  className="font-display text-[10vw] md:text-[7vw] font-black leading-none tracking-tight"
+                  className="font-display text-5xl sm:text-7xl md:text-8xl font-black leading-none tracking-tight"
                   style={{
                     background: 'linear-gradient(135deg, #00d4ff 0%, #0096ff 50%, #0066cc 100%)',
                     WebkitBackgroundClip: 'text',
@@ -134,14 +134,14 @@ export default function StatsSection() {
                 </span>
               </div>
               <span 
-                className="font-mono text-sm uppercase tracking-widest mt-2 block"
+                className="font-mono text-xs sm:text-sm uppercase tracking-widest mt-2 block"
                 style={{ color: 'rgba(255, 255, 255, 0.5)' }}
               >
                 {stat.label}
               </span>
               {index < stats.length - 1 && (
                 <div 
-                  className="mt-8 w-full" 
+                  className="mt-6 sm:mt-8 w-full" 
                   style={{ height: '1px', background: 'linear-gradient(90deg, rgba(0, 150, 255, 0.3), transparent)' }}
                 />
               )}
@@ -150,10 +150,10 @@ export default function StatsSection() {
         </div>
 
         {/* Right Column - 3D Object */}
-        <div className="w-1/2 h-full flex flex-col items-center justify-center pr-[6vw] pl-[4vw]">
+        <div className="w-full md:w-1/2 h-auto md:h-full flex flex-col items-center justify-center px-[3vw] sm:px-[6vw] py-8 md:py-0 md:pr-[6vw] md:pl-[4vw]">
           <div
             ref={globeRef}
-            className="relative w-[30vw] h-[30vw] max-w-[400px] max-h-[400px]"
+            className="relative w-[50vw] sm:w-[40vw] md:w-[30vw] h-[50vw] sm:h-[40vw] md:h-[30vw] max-w-[300px] md:max-w-[400px] max-h-[300px] md:max-h-[400px]"
             style={{
               willChange: 'transform, opacity',
               perspective: '1000px',
@@ -213,7 +213,7 @@ export default function StatsSection() {
           {/* Caption */}
           <p
             ref={captionRef}
-            className="mt-12 text-center text-sm md:text-base max-w-[280px]"
+            className="mt-6 sm:mt-8 md:mt-12 text-center text-xs sm:text-sm md:text-base max-w-[280px]"
             style={{ color: 'rgba(255, 255, 255, 0.5)' }}
           >
             Built for scale. Tuned for culture.
