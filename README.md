@@ -1,73 +1,131 @@
-# React + TypeScript + Vite
+# Tapcore Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official website for **Tapcore Media Pvt. Ltd.**  
+A high-performance, animation-driven brand website built with modern frontend tooling.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## React Compiler
+- React + TypeScript  
+- Vite  
+- GSAP + ScrollTrigger (advanced scroll animations)  
+- Tailwind CSS  
+- Lucide Icons  
+- Vercel (deployment & hosting)  
+- GitHub (version control)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Cinematic hero section with scroll-driven animations  
+- GSAP-powered text, card, and section transitions  
+- Responsive, performance-optimized layout  
+- Modular section-based architecture  
+- Production-ready TypeScript setup  
+- Auto-deployment via GitHub → Vercel  
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📁 Project Structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+│
+├── sections/
+│   ├── HeroSection.tsx
+│   ├── ManifestoSection.tsx
+│   ├── ServicesSection.tsx
+│   └── ...
+│
+├── components/
+├── styles/
+├── assets/
+├── App.tsx
+└── main.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Getting Started (Local Development)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clone the repository
+```bash
+git clone https://github.com/scanservedelhi-collab/tapcore-website.git
+cd tapcore-website
 ```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Run the development server
+```bash
+npm run dev
+```
+
+Open in browser:
+http://localhost:5173
+
+---
+
+## 🏗️ Build for Production
+
+```bash
+npm run build
+```
+
+The production build output is generated in:
+dist/
+
+---
+
+## 🌍 Deployment
+
+This project is deployed using **Vercel**.
+
+Deployment flow:
+GitHub (main branch) → Vercel Build → Live Production Site
+
+Every push to the `main` branch triggers an automatic redeploy.
+
+---
+
+## 🌐 Custom Domain
+
+The domain is managed via **Wix**, with DNS pointing to **Vercel**.
+
+---
+
+## ⚠️ Notes & Best Practices
+
+- Do NOT commit `.env` files  
+- Do NOT push `node_modules`  
+- Test GSAP animations thoroughly before deployment  
+- Use `git pull --rebase` to sync with the remote repository  
+- Avoid force-pushing to `main`
+
+---
+
+## 📌 Planned Enhancements
+
+- Contact form using Vercel Serverless Functions  
+- Optional CMS integration  
+- Performance and Lighthouse optimizations  
+- SEO & OpenGraph metadata  
+- Reduced-motion accessibility support  
+
+---
+
+## 👤 Maintained By
+
+**Sunny Singh**  
+Tapcore Media Pvt. Ltd.
+
+---
+
+## 📄 License
+
+This project is proprietary and intended for internal use by Tapcore Media Pvt. Ltd.

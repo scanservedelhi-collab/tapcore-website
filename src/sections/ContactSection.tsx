@@ -1,7 +1,7 @@
 import { useRef, useLayoutEffect, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowRight, Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, MessageCircle } from 'lucide-react';
 import ContactFormModal from '../components/ContactFormModal';
 
 gsap.registerPlugin(ScrollTrigger);
