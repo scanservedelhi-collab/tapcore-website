@@ -42,18 +42,20 @@
   }
   
   body {
-  @apply antialiased;
-  font-family: 'Inter', sans-serif;
-  overflow-x: hidden;
-
-  background-image: url("/hero_city.png");
+    @apply antialiased;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    background-color: #535c77;
+    background-image: none;
+  /*background-image: url("/hero_city.png");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
 
   background-attachment: fixed;
-
+  */
   min-height: 100vh;
+  
 }
 
 }

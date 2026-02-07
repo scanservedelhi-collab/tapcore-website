@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navigation from './components/Navigation';
 import HeroSection from './sections/HeroSection';
 import ManifestoSection from './sections/ManifestoSection';
+import HeroManifestoWrapper from './sections/HeroManifestoWrapper';
 import ServicesSection from './sections/ServicesSection';
 import WorkSection from './sections/WorkSection';
 import StatsSection from './sections/StatsSection';
@@ -29,22 +30,32 @@ function App() {
 
       {/* Main Content */}
       <main className="relative">
+      {/* Shared background for Hero + Manifesto */}
+      <HeroManifestoWrapper>
         <HeroSection />
         <div id="about">
           <ManifestoSection />
         </div>
-        <div id="services">
-          <ServicesSection />
-        </div>
-        <div id="work">
-          <WorkSection />
-        </div>
-        <StatsSection />
-        <div id="contact">
-          <ContactSection />
-        </div>
-        <FooterSection />
-      </main>
+      </HeroManifestoWrapper>
+
+      {/* Normal sections (no shared background) */}
+      <div id="services">
+        <ServicesSection />
+      </div>
+
+      <div id="work">
+        <WorkSection />
+      </div>
+
+      <StatsSection />
+
+      <div id="contact">
+        <ContactSection />
+      </div>
+
+      <FooterSection />
+    </main>
+
     </>
   );
 }

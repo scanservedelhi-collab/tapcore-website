@@ -1,10 +1,10 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
   padding: 0;
-  text-align: center;
-  background-image: url("/public/hero_city.png");
 }
+
 
 .logo {
   height: 6em;

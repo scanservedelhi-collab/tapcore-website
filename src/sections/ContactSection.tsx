@@ -130,7 +130,7 @@ export default function ContactSection() {
                 <span className="text-xs sm:text-sm">accounts@tapcoremedia.com</span>
               </a>
               <a
-                href="https://web.whatsapp.com/send?phone=919625898987&send=hey%20there"
+                href="https://wa.me/919625898987?text=Hi%20Tapcore%2C%20I%20want%20to%20start%20a%20project"
                 className="flex items-center gap-2 transition-colors hover:text-cyan-400"
               >
                 <MessageCircle className="w-3 h-3 sm:w-4 sm:h-4" />

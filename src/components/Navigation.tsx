@@ -3,10 +3,10 @@ import { Menu, X } from 'lucide-react';
 import ContactFormModal from './ContactFormModal';
 
 const navLinks = [
-  { label: 'Work', href: '#work' },
+  { label: 'Our Clients', href: '#work' },
   { label: 'Services', href: '#services' },
   { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Get in touch', href: '#contact' },
 ];
 
 export default function Navigation() {
